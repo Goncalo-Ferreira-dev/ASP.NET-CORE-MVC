@@ -22,7 +22,6 @@
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/scopedcss/bundle/EmployeesManagement.styles.css
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/scopedcss/projectbundle/EmployeesManagement.bundle.scp.css
-/workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/compressed/rc02xeqw2w-{0}-b9sayid5wm-b9sayid5wm.gz
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/compressed/ceqo96f195-{0}-61n19gt1b8-61n19gt1b8.gz
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/compressed/lavmy2pisk-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/compressed/ej7tu357th-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -278,3 +277,4 @@
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/bin/Debug/net10.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/bin/Debug/net10.0/runtimes/win/lib/net9.0/System.Windows.Extensions.dll
 /workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/EmployeesManagement.csproj.AssemblyReference.cache
+/workspaces/ASP.NET-CORE-MVC/EmployeesManagement/obj/Debug/net10.0/compressed/rc02xeqw2w-{0}-j2c96po7m8-j2c96po7m8.gz
