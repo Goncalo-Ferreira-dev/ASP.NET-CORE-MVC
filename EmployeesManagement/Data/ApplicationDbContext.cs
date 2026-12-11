@@ -11,5 +11,8 @@ public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
 public DbSet<Employee> Employees { get; set; }
 
 public DbSet<Department> Departments { get; set; }
+
+public DbSet<Role> Roles { get; set; }
+public DbSet<Service> Services { get; set; }
 }
 }
